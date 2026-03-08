@@ -1,0 +1,8 @@
+apiVersion: compute.example.com/v1alpha1
+kind: VirtualMachine
+metadata:
+  name: my-vm
+  annotations:
+      argocd.argoproj.io/sync-wave: "3"
+spec: 
+  location: "US"
